@@ -140,7 +140,7 @@ function filmEnd(t){
     circle(0,0,3,gold);arc(0,0,16,0,TAU,gold,1.2);arc(0,0,22,0,TAU,'#9e6743',.8)
    })
    center(chosen.length?'明年，继续拍。':'明年，继续写。',277,507,53,ivory,song,650,417);
-   center(year+'    /    '+owner,270,570,19,gold,mono,450);
+   center(year+' → '+nextYear+'    /    '+owner,270,570,19,gold,mono,450,422);
  });
  grain(.096)
 }

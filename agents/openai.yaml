@@ -1,4 +1,4 @@
 interface:
-  display_name: "AI 年度清单 · 3.0"
+  display_name: "AI 年度清单 · 3.0.1"
   short_description: "跨平台汇总 AI 用量、活跃日和真实作品，生成互动年报、视频与海报"
   default_prompt: "用 $ai-year-review 制作我的多平台 AI 年报。按日期合并活跃日，标明用量缺口，展示真实作品，导出选中风格的竖屏视频和海报。"
