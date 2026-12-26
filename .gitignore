@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+.DS_Store
+node_modules/
+*.jsonl*
+统计/
+成品/
+故事.json
+*.mp4
+*.mov
+*.wav
+.env*
