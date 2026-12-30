@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;media-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>@@YEAR@@ AI 年度清单 ｜ 像素冒险</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#13102a;color:#fff5da;font:16px/1.4 "PingFang SC","Microsoft YaHei",sans-serif}button{appearance:none;background:none;color:inherit;font:inherit;cursor:pointer;border:none;padding:0}button:disabled{opacity:.36;cursor:default}
+button:focus-visible{outline:3px dashed #ffcb4e;outline-offset:2px}button:hover{color:#ffda64}
+:root{--sun:#ffd255;--mint:#64f1cc;--ink:#15102f;--mono:Menlo,Consolas,monospace}
+main{display:grid;grid-template-columns:1fr 1fr;min-height:100svh;max-width:1700px;margin:auto}
+aside{display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,1.8vh,24px);padding:24px clamp(32px,5vw,110px)}
+header,.row,.bar,.space{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{color:var(--mint);font-size:14px;font-weight:750}.heart{color:#ff726b;font-size:19px;margin-right:.6em}h1{font-size:clamp(32px,3.8vw,80px);line-height:1.14;text-shadow:0 4px #644d9c;margin:0;letter-spacing:.01em}h1 span{font:950 1.13em var(--mono);letter-spacing:-.06em;color:var(--sun);text-shadow:0 4px #a84451;margin-right:.14em}
+.year{font:900 clamp(21px,2vw,44px)/1.1 var(--mono);text-align:right;color:var(--mint)}.year small{display:block;font:800 .5em/1.7 sans-serif;letter-spacing:.15em;color:#fff6d8}
+#road{width:100%;height:clamp(72px,12.5vh,168px);image-rendering:pixelated;box-shadow:0 0 0 3px #594595}
+nav,#mobileNav{display:grid;gap:4px}.entry{width:100%;background:#292349;padding:0 14px;height:clamp(32px,4.6vh,55px);display:flex;align-items:center;font-size:clamp(15px,1.21vw,23px);font-weight:750;gap:1em;border-left:3px solid #564483;text-align:left}
+.entry b,.entry small{font:700 .95em var(--mono);color:var(--mint)}.entry small{font-size:12px;margin-left:auto;color:#c4b5ed}.entry:hover{background:#453671}.entry.sel{background:var(--sun);color:var(--ink);box-shadow:inset 0 -4px #d38046,inset 0 3px #fff6ae;border-color:var(--sun)}.entry.sel :is(b,small){color:inherit}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.tools button,.bar button{font-weight:700;font-size:14px;padding:8px 0;background:#332957;border-bottom:3px solid #4d4073}.tools button:first-child{color:var(--mint)}
+.micro{font:13px var(--mono);border-top:2px dashed #59458f;color:#cbbdec;padding-top:13px}
+section{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:radial-gradient(#594b9261 1px,transparent 1.5px) 0 0/14px 14px,radial-gradient(ellipse at center,#493174,#201b42 75%);min-width:0}
+section{--cw:min(90%,(100svh - 124px)*.5625,720px)}#frame{width:var(--cw);position:relative;aspect-ratio:9/16;box-shadow:0 0 0 4px #0d0a23,0 0 0 7px #846bc1,0 0 0 10px #16102c,0 7px 0 10px #100c22;touch-action:pan-y}
+#screen,#pad{position:absolute;inset:0;width:100%;height:100%}#pad button,#pad input,.foil{position:absolute;background:none;margin:0;padding:0;border:none;cursor:pointer;color:transparent;touch-action:manipulation}
+#pad button:hover,#pad button:focus-visible{outline:2px dashed #ffefad;background:#fff1a818;outline-offset:-3px}#pad input{opacity:.01;touch-action:none}.foil{cursor:crosshair;touch-action:none}
+#controls{width:min(94%,max(340px,var(--cw)));margin-top:9px}#progress{display:flex;gap:2px}#progress button{flex:1;height:16px;position:relative}#progress button:before{content:'';position:absolute;top:6px;left:0;right:0;height:5px;background:#584986}#progress .done:before{background:var(--mint)}#progress .now:before,#progress button:hover:before{background:var(--sun);height:8px;top:4px}
+.bar{margin-top:6px;font:12px var(--mono)}.bar button{font:750 14px sans-serif;padding:9px 13px}.bar #next{background:var(--sun);border-color:#c67543;color:var(--ink)}
+#phone{display:none}dialog{width:min(90vw,500px);background:#241c47;color:#fff3cc;border:3px solid #8f76d5;padding:18px 22px;max-height:89svh}dialog::backdrop{background:#100e29cb}dialog h2{font-size:19px}dialog p{line-height:1.75}dialog .tools{margin-top:15px}
+@media(max-height:760px){aside{padding-block:10px;gap:9px}#road{height:10vh}.entry{height:4.65vh;min-height:30px;font-size:15px}.tools button{padding:5px 0;font-size:13px}.micro{padding-top:6px}h1{font-size:min(4vw,6vh)}}
+@media(max-width:960px){aside{padding-inline:23px}.tools button,.micro{font-size:12px}.bar button{font-size:12px}.bar{font-size:11px}.year{font-size:21px}}
+@media(max-width:760px){aside{display:none}main{grid-template-columns:1fr}#phone{display:flex;width:92%;height:35px;color:var(--mint);font-size:14px;font-weight:750}section{--cw:min(91%,(100svh - 171px)*.5625);min-height:100svh;padding:8px 0}#progress{gap:1px}.bar button{font-size:12px;padding:8px}.bar{font-size:11px;gap:3px}.entry{min-height:38px}.tools button{font-size:12px}}
+body.clean main{display:block}body.clean aside,body.clean #controls,body.clean #phone{display:none}body.clean section{height:100svh;background:#080619}body.clean #frame{width:min(100vw,56.25svh);box-shadow:none}body.clean #pad button{outline:none;background:none}#back{display:none}.clean #back{display:block;position:fixed;right:0;top:0;opacity:0;font-size:13px;padding:12px;background:#100729}.clean #back:hover,.clean #back:focus{opacity:1}
+#nav{overflow:auto;min-height:0;max-height:46svh}#pad button{touch-action:manipulation}#screen{display:block;width:100%;height:100%;image-rendering:auto}#pad .drag{touch-action:none}#pad button:focus-visible{outline:3px solid #fff5b5}#frame{touch-action:pan-y}#db p{line-height:1.7}#db .entry{width:100%}#mobileNav{max-height:none}.entry small{white-space:nowrap}aside{overflow:auto}#progress>*{flex:1;min-width:1px}
+</style>
+<main><aside><header><span><span class="heart">♥</span><span id="scope"></span></span><button onclick="info()">关于数据 ⓘ</button></header><div class="row"><h1><span>AI</span>年度清单</h1><div class="year">@@YEAR@@<small>像素冒险</small></div></div><canvas id="road" width="500" height="106"></canvas><nav id="nav"></nav><div class="tools" id="tools"></div><div class="row micro"><span>← → 翻页　F 录屏视图</span><span id="score"></span></div></aside>
+<section><div id="phone" class="row"><button onclick="menu()">☰ 目录</button><span>像素冒险　/　@@YEAR@@</span><button onclick="reel()">▶ 精选</button></div>
+<div id="frame"><canvas id="screen" width="1080" height="1920" role="img" aria-label="AI 年度清单"></canvas><div id="pad"></div></div>
+<div id="controls"><div id="progress"></div><div class="bar"><button id="prev" onclick="go(page-1)">← 上一页</button><span id="meter" aria-live="polite"></span><button id="next" onclick="go(page+1)">开始冒险 →</button></div></div></section></main>
+<dialog id="dlg"><div class="row"><h2 id="dh"></h2><button onclick="$('dlg').close()">关闭 ✕</button></div><div id="db"></div></dialog><button id="back" onclick="clean()">退出录屏</button>
+<script>
+const D=@@DATA@@,book=@@BOOK@@,atlasURL="data:image/png;base64,@@ATLAS@@";
+@@JS@@
+</script></html>

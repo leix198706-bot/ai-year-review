@@ -85,7 +85,7 @@ if args.story:
   stills=w.get('stills',[])
   check(isinstance(stills,list) and len(stills)<=2,'每件作品最多两张附加原帧')
   data['works'].append(dict(name=clean(w['name'],18),month=d.month,text=clean(w['text'],56),image=frame(w['image']),short=clean(w.get('short',w['name']),18),kind=clean(w.get('kind','作品'),6),stills=[frame(rel) for rel in stills]))
-if args.data:data['track']=[[round(v/data['peakValue'],5) for d,v in sorted(days.items()) if d.month==m] for m,_ in data['months']]
+if args.data:data['track']=[[round(v/(data['peakValue'] or 1),5) for d,v in sorted(days.items()) if d.month==m] for m,_ in data['months']]
 tpl=''
 result=tpl.replace('__REPORT_DATA__',json.dumps(data,ensure_ascii=False).replace('<','\\u003c'))
 if not args.data:p.error('综合报告请运行 studio.py')

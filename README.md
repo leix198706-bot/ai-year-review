@@ -1,77 +1,121 @@
-# AI 年度清单 · v3.0.1
+# AI 年度清单
 
-把这一年和 AI 一起完成的事，做成一份会动的年报。
+从这一年用 AI 做过的事里，挑几件值得留下的，做成能翻、能玩的个人年报。
 
-[下载十套动效预览页](https://github.com/leix198706-bot/ai-year-review/releases/download/v3.0.1/ai-year-review.html) · [GitHub 安装包](https://github.com/leix198706-bot/ai-year-review/releases/tag/v3.0.1) · [统计口径](references/sources.md) · [作品与故事](references/story.md)
+[下载 v4.0 安装包](https://github.com/leix198706-bot/ai-year-review/releases/download/v4.0/ai-year-review-v4.0.zip) · [查看发行说明和文件校验值](https://github.com/leix198706-bot/ai-year-review/releases/tag/v4.0) · [已有旧版？看升级步骤](#upgrade)
 
-- **回顾用量**　按北京时间合并活跃日，查看每月用量、最长连续天数和平台足迹。缺失的 Token 不推算。
-- **呈现作品**　加入第一句提问、里程碑与作品原图，也可以只展示统计。
-- **选择风格**　纸上造物局、双色印刷、光的档案馆、水墨长卷、像素冒险、复古胶片、建筑蓝图、剪纸灯影、极简瑞士海报、深空航行。
-- **保存与分享**　生成可离线翻阅的互动 HTML，按需导出 9∶16 视频、PNG 海报、开场和片尾。
+**先看效果。** 下载下方任一 HTML，在电脑浏览器里打开。预览使用同一组虚构数据，不读取你的电脑或聊天记录。
 
-十套演示均使用 2026 年虚构数据。回顾这一年时显示 2026，展望下一年时显示 2027。制作自己的报告时，年份随所选年份变化。下载预览页后，在电脑浏览器打开即可。安装技能后再制作自己的年报。
+| 想体验什么 | 点这里下载 |
+| --- | --- |
+| 给同一份年报换风格，比较十套模板 | [经典工作室](https://github.com/leix198706-bot/ai-year-review/releases/download/v4.0/ai-year-review.html) |
+| 翻阅月份故事、作品回忆和来信 | [双色印刷互动样例](https://github.com/leix198706-bot/ai-year-review/releases/download/v4.0/demo-print.html) |
+| 点亮月份岛屿、刮开成就、打开回忆宝箱 | [像素冒险互动样例](https://github.com/leix198706-bot/ai-year-review/releases/download/v4.0/demo-pixel.html) |
 
 ## 从 GitHub 安装
 
 ### 方式一　复制给本机 AI
 
-在支持本地文件和联网下载的 Codex、Claude Code 或 WorkBuddy 中发送以下文字。已有同名技能时先把旧版备份到 skills 目录以外。
+在能联网下载、能访问本机文件的 Codex、Claude Code 或 WorkBuddy 中，复制并发送下面整段话。
 
-> 请从 https://github.com/leix198706-bot/ai-year-review 安装 v3.0.1 的 ai-year-review 到当前客户端的个人技能目录。请先检查代码与安装目标，使用仓库根目录的 SKILL.md、agents、assets、references 和 scripts。若目标已存在就停止，保留原文件。安装后检查文件是否齐全，告诉我如何在新对话中使用。不要读取我的对话记录、额外安装依赖或上传资料。
+```text
+请从 https://github.com/leix198706-bot/ai-year-review 安装 v4.0 的 ai-year-review。
+先检查版本、代码和当前客户端的个人技能目录。下载该版本发行页中的 ai-year-review-v4.0.zip，核对 SHA256SUMS.txt，再解压到临时目录。
+将含有 SKILL.md 的 ai-year-review 文件夹安装到个人技能目录。若已有同名技能，先停止并告诉我位置，不要覆盖。
+安装后检查文件是否齐全，运行 scripts/doctor.py，告诉我如何开始。安装期间不读取对话内容，不另外安装依赖，不上传资料。
+```
 
-### 方式二　下载 GitHub Release
+安装后重启客户端，新建对话。在 Codex 输入 `$ai-year-review`，在 Claude Code 输入 `/ai-year-review`，在 WorkBuddy 里选择「AI 年度清单」。首次使用可以直接复制下文的示例。
 
-只选一行。也可下载[完整分享包](https://github.com/leix198706-bot/ai-year-review/releases/download/v3.0.1/ai-year-review-v3.0.1.zip)，解压后打开 **00-安装与使用.html**。完整包内有虚构样例、CSV 模板和可选的 Python 安装器，不能把完整包直接导入客户端。
+### 方式二　手动安装
 
-| 平台 | 下载 | 安装方法 |
-| --- | --- | --- |
-| Codex | [通用 ZIP](https://github.com/leix198706-bot/ai-year-review/releases/download/v3.0.1/ai-year-review-Codex-Claude-Code.zip) | 解压，把 ai-year-review 放进 ~/.codex/skills/ |
-| Claude Code | [通用 ZIP](https://github.com/leix198706-bot/ai-year-review/releases/download/v3.0.1/ai-year-review-Codex-Claude-Code.zip) | 解压，把 ai-year-review 放进 ~/.claude/skills/ |
-| WorkBuddy | [专用 ZIP](https://github.com/leix198706-bot/ai-year-review/releases/download/v3.0.1/ai-year-review-WorkBuddy.zip) | 技能 → 添加技能 → 上传技能，选择本行 ZIP。或解压到 ~/.workbuddy/skills/ |
-| 豆包工作 | [本地测试 ZIP](https://github.com/leix198706-bot/ai-year-review/releases/download/v3.0.1/ai-year-review-DoubaoWork-TEST.zip) | 仅验证解压后用自备 CSV 运行本地脚本。客户端导入与脚本权限未验证，无法自动读取历史 |
+下载 [ai-year-review-v4.0.zip](https://github.com/leix198706-bot/ai-year-review/releases/download/v4.0/ai-year-review-v4.0.zip)，解压后把里面的 `ai-year-review` 文件夹放到对应位置。
 
-Windows 资源管理器中将 ~/ 换成 %USERPROFILE%\，路径分隔符用反斜杠。自定义目录以客户端设置为准。文件应是 skills/ai-year-review/SKILL.md，避免多套一层文件夹。安装后重启客户端并新建对话。
+| 客户端 | 默认安装后应能找到的文件 |
+| --- | --- |
+| Codex | `~/.codex/skills/ai-year-review/SKILL.md` |
+| Claude Code | `~/.claude/skills/ai-year-review/SKILL.md` |
+| WorkBuddy | `~/.workbuddy/skills/ai-year-review/SKILL.md` |
 
-### 方式三　用 Git 安装
+Windows 把 `~/` 换成 `%USERPROFILE%\`，目录分隔符用 `\`。自定义目录以客户端设置为准。文件夹内应同时包含 `SKILL.md`、`agents`、`assets`、`scripts`、`references` 和 `examples`。若出现两层同名目录，移动包含 `SKILL.md` 的内层文件夹。
 
-已安装 Git 的用户可以在 macOS 终端或 Windows PowerShell 中**只执行对应的一行**。以下命令固定到 v3.0.1，如目标目录非空，Git 会停止。
+### 方式三　使用 Git
 
-~~~sh
-# Codex
-git clone --depth 1 --branch v3.0.1 https://github.com/leix198706-bot/ai-year-review.git "$HOME/.codex/skills/ai-year-review"
+已有 Git 的用户可以在 macOS 或 Linux 终端运行下面的命令。以 Codex 首次安装为例，其他客户端请替换目标目录。
 
-# Claude Code
-git clone --depth 1 --branch v3.0.1 https://github.com/leix198706-bot/ai-year-review.git "$HOME/.claude/skills/ai-year-review"
+```sh
+git clone --depth 1 --branch v4.0 https://github.com/leix198706-bot/ai-year-review.git "$HOME/.codex/skills/ai-year-review"
+```
 
-# WorkBuddy
-git clone --depth 1 --branch v3.0.1 https://github.com/leix198706-bot/ai-year-review.git "$HOME/.workbuddy/skills/ai-year-review"
-~~~
+<a id="upgrade"></a>
 
-## 生成第一份报告
+### 从 v3.x 升级或重装
 
-Codex 可输入 $ai-year-review，Claude Code 可输入 /ai-year-review，WorkBuddy 选择已安装的技能。新建对话，按需修改年份和授权范围。
+1. 退出正在使用该技能的客户端。把原来的 `ai-year-review` 文件夹完整移到技能目录以外备份，保留自己改过的文件和旧年报。
+2. 用上面的任一方式安装 v4.0，避免把新旧脚本混在一起。技能调用名仍是 `ai-year-review`。
+3. 重启并新建对话。检查显示名「AI 年度清单」，确认技能目录中有 `scripts/full.py`、`assets/print.html` 和 `assets/pixel.html`。需要回退时，将新版移出技能目录，再把备份放回原位。
 
-> 请使用 ai-year-review 生成我今年的 AI 年报。先检查环境，只统计本机 Codex、Claude Code 和 WorkBuddy 的使用记录，合并同日活动，注明数据缺口。等我核对结果后，再生成十种风格可切换的互动年报。不要上传资料或发布。
+## 做第一份年报
 
-> 请使用我随后提供的作品原图，帮我整理作品故事。确认后导出双色印刷版竖屏 MP4 和分享海报，保留原图比例，视频静音。
+下面以 Codex 为例。如果只想看用量，第一步就够了。想加入自己的作品和来信，再继续第二步。
 
-### 先用虚构记录试跑
+### 1. 先看数字
 
-需要 Python 3.9+。在克隆得到的仓库根目录运行，Windows 可把 python3 换成 py -3。以下命令只导入示例表，不扫描个人历史。输出目录必须尚不存在。
+```text
+用 $ai-year-review 做今年的 AI 年度清单。只统计本机 Codex 的使用量和活跃日，先告诉我记录覆盖的日期、每月用量和缺失情况。用双色印刷生成只含汇总数据的分享版。不要摘录聊天内容，不要上传。
+```
 
-~~~sh
-python3 -B -X utf8 scripts/year.py 2026 ../demo-2026 --through 2026-11-30 --csv examples/daily.csv --story examples/story.json --mode html
-~~~
+也可以指定 Claude Code、WorkBuddy，或要求合并多个来源。多平台同一天只计一个活跃日。其他设备的记录不会自动出现。豆包等补充记录可以按[日汇总表](references/daily.csv)导入。当前支持的 CSV 平台标识见[统计口径](references/sources.md)。
 
-用浏览器打开上一级目录的 demo-2026/成品/index.html。样例包含 65 个活跃日，已知用量 4,095,458 Token。填写自己的[空白 CSV](references/daily.csv) 时，每个平台每天一行，只填写确有活动的日期。不要同时扫描和导入同一平台。
+### 2. 做一份留给自己的回忆
 
-### 环境与隐私
+```text
+复用刚才的统计，另做一份私人互动年报。我允许你从今年本机的 Codex 用户短消息中找线索。请先按月份列出几件有日期或作品依据的事，等我选好再写。没有记录的地方不要编。不要上传或公开。
+```
 
-- 使用 CSV 生成网页需要 Python 3.9+。扫描 Codex 本机记录还需要 Node.js 24。
-- 渲染视频和海报需 Node.js、Chrome、playwright-core、FFmpeg 和 ffprobe。可在技能目录执行 python3 -B scripts/doctor.py 检查环境。若仅缺浏览器控制模块，可在该目录执行 npm install --no-save --no-package-lock playwright-core。
-- 离线 HTML 可直接查看。按需导出请让 AI 用 scripts/publish.py 在电脑上打开成品目录。更多参数见 [SKILL.md](SKILL.md)。
-- macOS 已验证本地脚本，Windows 真机和各客户端内实际调用仍需实测。更新前请备份到 skills 以外，手动安装版移出技能目录即可停用。
+选好事件后，附上两三张作品图，补一句「那时为什么想做这件事」。不希望读取对话时，可直接指定“只用我提供的图片和文字”。已授权的消息样本和用户选定的作品可用于组织回忆，来信由调用技能的 AI 根据材料撰写。只有汇总数字时不会凭空生成个人经历。
 
-脚本在本机处理输入。AI 客户端可能按自己的设置同步对话或附件。请只授权需要的来源。不要把原始日志、账号目录、真实数据或成品提交到仓库，发布作品前检查提问、署名和原图。
+```text
+把我选中的经历和这几张作品图做成私人互动年报。用像素冒险模板，保留作品原图比例。把“AI 眼中的我”和“给我的一封信”先发给我看，确认后再生成离线网页。
+```
 
-Token 汇总可能包含缓存、自动任务、子代理和跨客户端转发请求。不同平台记录的范围不同，统计不能用于核对账单。
+### 3. 选模板，保存成品
+
+| 想做的年报 | 可选模板和输出 |
+| --- | --- |
+| 随时换风格 | 经典工作室提供纸上造物局、双色印刷、光的档案馆、水墨长卷、像素冒险、复古胶片、建筑蓝图、剪纸灯影、极简瑞士海报、深空航行 |
+| 深度互动 | 双色印刷或像素冒险。按资料生成月份回顾、竞猜、成就、回忆、作品和来信等章节。两种模板的玩法不同 |
+| 只分享统计 | 双色印刷或像素冒险。单独生成汇总文件，不包含私人原话、作品、声音和来信 |
+
+```text
+沿用已确认的年报，导出 9:16 竖屏 MP4 和 PNG 海报，同时保留完整互动 HTML。放在新的成品目录，告诉我文件位置，不要发布。
+```
+
+- 打开 `index.html` 可以互动。深度互动版的 MP4 为静音自动演示，按钮、刮奖等操作只在网页中生效。像素冒险还支持导出精选片段。
+- 经典工作室里的同名模板用来换视觉风格。想体验月份岛屿等玩法，请明确说“像素冒险互动版”。具体章节取决于可用记录。
+- 分享前检查数字是否会透露个人习惯。需要公开时使用单独生成的汇总文件，不要发送整个项目目录。私人网页可能内嵌作品、引文和音频，即使未翻到对应页也能从文件中读取。
+
+## 环境检查与常见问题
+
+- 读取日表和制作汇总网页需要 Python 3.9+。采集 Codex 本机记录还需 Node.js 24+。导出视频和海报需 Node.js、Chrome、Playwright 浏览器控制模块、FFmpeg 和 ffprobe。
+- 在安装后的技能目录运行 `python3 -B scripts/doctor.py` 检查环境。缺少导出依赖时，可以先制作 HTML。Windows 如使用 Python 启动器，请把 `python3` 换成 `py -3`。
+- 找不到技能时，检查安装位置、同名嵌套目录和客户端是否已重启。已有统计项目可直接复用，二次生成请指定新的输出目录。
+- 活跃日按北京时间计算。未记录用量的日期与零用量分开处理。Token 可能包含缓存、自动任务和子代理调用，不能用来核对账单。
+- 脚本在本机处理输入。客户端可能按自身设置同步对话和附件。仅授权需要的来源。macOS 上已用样例验证脚本和网页，Windows 与不同客户端的实际调用环境可能有差异。
+
+<details>
+<summary>用虚构数据在终端试跑，无需读取个人记录</summary>
+
+在技能根目录执行。下面用的是示例年份，输出目录需尚不存在。第一条命令使用随包附带的日汇总表和示例作品。第三条命令中的私人输入也是虚构样例。
+
+```sh
+python3 -B -X utf8 scripts/year.py 2026 ../demo-2026 --through 2026-11-30 --csv examples/daily.csv --story examples/story.json --mode stats
+python3 -B -X utf8 scripts/full.py 2026 ../demo-2026 --audience share --style print --out ../demo-2026/summary
+python3 -B -X utf8 scripts/full.py 2026 ../demo-2026 --audience private --allow-private --style pixel --profile examples/profile.json --story examples/story.json --out ../demo-2026/pixel
+```
+
+打开 `../demo-2026/summary/index.html` 或 `../demo-2026/pixel/index.html`。示例有 65 个活跃日，已知用量为 4,095,458 Token。
+
+</details>
+
+[完整调用说明](SKILL.md) · [作品素材格式](references/story.md) · [互动编选](references/interactive.md) · [月份互动设计](references/adventure.md)
