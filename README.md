@@ -2,9 +2,27 @@
 
 从这一年用 AI 做过的事里，挑几件值得留下的，做成能翻、能玩的个人年报。
 
+**[▶ 在线预览十套风格](https://leix198706-bot.github.io/ai-year-review/#styles)** · [双色印刷互动版](https://leix198706-bot.github.io/ai-year-review/demo-print.html) · [像素冒险互动版](https://leix198706-bot.github.io/ai-year-review/demo-pixel.html) · [安装指南](https://leix198706-bot.github.io/ai-year-review/#install)
+
 [下载 v4.0 安装包](https://github.com/leix198706-bot/ai-year-review/releases/download/v4.0/ai-year-review-v4.0.zip) · [查看发行说明和文件校验值](https://github.com/leix198706-bot/ai-year-review/releases/tag/v4.0) · [已有旧版？看升级步骤](#upgrade)
 
-**先看效果。** 下载下方任一 HTML，在电脑浏览器里打开。预览使用同一组虚构数据，不读取你的电脑或聊天记录。
+## 风格放映厅
+
+点封面播放动效，手机上左右滑动就能换风格。播放时可以跳转章节，也可以切换到海报。以下预览均使用虚构数据。
+
+| 纸上造物局 | 双色印刷 | 光的档案馆 | 水墨长卷 | 像素冒险 |
+|:---:|:---:|:---:|:---:|:---:|
+| [![纸上造物局](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/01.webp)](https://leix198706-bot.github.io/ai-year-review/?style=1#styles) | [![双色印刷](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/02.webp)](https://leix198706-bot.github.io/ai-year-review/?style=2#styles) | [![光的档案馆](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/03.webp)](https://leix198706-bot.github.io/ai-year-review/?style=3#styles) | [![水墨长卷](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/04.webp)](https://leix198706-bot.github.io/ai-year-review/?style=4#styles) | [![像素冒险](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/05.webp)](https://leix198706-bot.github.io/ai-year-review/?style=5#styles) |
+
+| 复古胶片 | 建筑蓝图 | 剪纸灯影 | 极简瑞士海报 | 深空航行 |
+|:---:|:---:|:---:|:---:|:---:|
+| [![复古胶片](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/06.webp)](https://leix198706-bot.github.io/ai-year-review/?style=6#styles) | [![建筑蓝图](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/07.webp)](https://leix198706-bot.github.io/ai-year-review/?style=7#styles) | [![剪纸灯影](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/08.webp)](https://leix198706-bot.github.io/ai-year-review/?style=8#styles) | [![极简瑞士海报](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/09.webp)](https://leix198706-bot.github.io/ai-year-review/?style=9#styles) | [![深空航行](https://raw.githubusercontent.com/leix198706-bot/ai-year-review/gh-pages/covers/10.webp)](https://leix198706-bot.github.io/ai-year-review/?style=10#styles) |
+
+想体验完整故事，可以[翻开双色印刷版的来信](https://leix198706-bot.github.io/ai-year-review/demo-print.html)，或[进入像素冒险版的月份地图](https://leix198706-bot.github.io/ai-year-review/demo-pixel.html)。
+
+### 离线体验
+
+在[放映厅](https://leix198706-bot.github.io/ai-year-review/#styles)里点「下载十套动效预览页」可保存整页。也可以下载下方独立 HTML，在电脑浏览器里打开。
 
 | 想体验什么 | 点这里下载 |
 | --- | --- |
